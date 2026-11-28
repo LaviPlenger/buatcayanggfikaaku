@@ -1,0 +1,3 @@
+Buka index.html di browser (Chrome/Safari). Biarkan music.mp3 satu folder dengan index.html.
+Ubah tanggal jadian langsung di halaman (default 21 Mei 2026).
+Ganti lagu: ganti file music.mp3 dengan lagu lain bernama sama.
